@@ -1,0 +1,61 @@
+======================================================================
+SCENARIO 1: NEUTRAL DISCOVERY - SIMULATION REPORT
+======================================================================
+Generated: 2026-01-23 10:38:41.577930
+
+METHODOLOGY
+----------------------------------------------------------------------
+Algorithm: TF-IDF + Cosine Similarity
+Features: Title text only (mock data limitation)
+No External Signals: Citations, venue, publisher ignored
+Top-K Results: 20 per query
+
+RANKING STATISTICS
+----------------------------------------------------------------------
+Total rankings: 12,000
+Queries processed: 600
+Unique publishers in results: 333
+
+PUBLISHER DISTRIBUTION (Top 10)
+----------------------------------------------------------------------
+  Oxford University Press                  2016 ( 16.8%)
+  Elsevier BV                              1335 ( 11.1%)
+  Unknown                                  1314 ( 10.9%)
+  Cambridge University Press                812 (  6.8%)
+  Springer Nature                           776 (  6.5%)
+  Wiley                                     498 (  4.2%)
+  Nature Portfolio                          335 (  2.8%)
+  Springer Science+Business Media           293 (  2.4%)
+  Institute of Electrical and Electronics   280 (  2.3%)
+  American Physical Society                 234 (  1.9%)
+
+OA STATUS DISTRIBUTION
+----------------------------------------------------------------------
+  closed     9059 ( 75.5%)
+  bronze     1170 (  9.8%)
+  green       915 (  7.6%)
+  diamond     338 (  2.8%)
+  gold        276 (  2.3%)
+  hybrid      242 (  2.0%)
+
+TA EXPOSURE DISTRIBUTION
+----------------------------------------------------------------------
+  high       4428 ( 36.9%)
+  none       3817 ( 31.8%)
+  low        2437 ( 20.3%)
+  medium     1318 ( 11.0%)
+
+AVERAGE RELEVANCE BY TA EXPOSURE
+----------------------------------------------------------------------
+  low        0.5306
+  high       0.5261
+  none       0.5200
+  medium     0.5162
+
+KEY OBSERVATIONS
+----------------------------------------------------------------------
+  • Top 3 publishers: 38.9% of results
+  • Open Access rate: 24.5%
+  • High TA exposure: 36.9%
+
+======================================================================

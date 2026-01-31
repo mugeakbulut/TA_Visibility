@@ -1,0 +1,54 @@
+======================================================================
+TAES (TA EXPOSURE SCORE) CALCULATION REPORT
+======================================================================
+Generated: 2026-01-23 10:02:57.515882
+
+METHODOLOGY
+----------------------------------------------------------------------
+TAES Formula:
+  TAES_p = z(w₁·Contracts_p + w₂·Duration_p + w₃·HybridFootprint_p)
+
+Component Weights:
+  w₁ (Contracts): 0.4
+  w₂ (Duration): 0.3
+  w₃ (Hybrid Footprint): 0.3
+
+OVERALL STATISTICS
+----------------------------------------------------------------------
+Total publishers analyzed: 1458
+Publishers with TA contracts: 116
+Mean TAES: 1.96
+Median TAES: 0.00
+Std. Dev TAES: 9.02
+
+TAES LEVEL DISTRIBUTION
+----------------------------------------------------------------------
+  Low: 182 (12.5%)
+  High: 24 (1.6%)
+  Medium: 18 (1.2%)
+  Very High: 1 (0.1%)
+
+TOP 15 PUBLISHERS BY TAES
+----------------------------------------------------------------------
+  Springer Nature                          | TAES: 100.0 | Level: Very High
+  Elsevier BV                              | TAES: 74.1 | Level: High
+  Cambridge University Press               | TAES: 73.6 | Level: High
+  Cambridge University Press               | TAES: 71.1 | Level: High
+  Cambridge University Press               | TAES: 70.8 | Level: High
+  Iop Publishing                           | TAES: 63.6 | Level: High
+  The Company Of Biologists                | TAES: 63.4 | Level: High
+  Rockefeller University Press             | TAES: 58.6 | Level: High
+  Springer Nature                          | TAES: 57.7 | Level: High
+  Wiley                                    | TAES: 56.9 | Level: High
+  Springer Nature                          | TAES: 54.7 | Level: High
+  Royal Society Of Chemistry               | TAES: 54.4 | Level: High
+  Hindawi Publishing Corporation           | TAES: 54.2 | Level: High
+  Springer Nature                          | TAES: 51.5 | Level: High
+  Springer Nature                          | TAES: 51.1 | Level: High
+
+COMPONENT CORRELATIONS
+----------------------------------------------------------------------
+  Contracts ↔ TAES: 0.928
+  Hybrid Footprint ↔ TAES: 0.498
+
+======================================================================

@@ -1,0 +1,63 @@
+======================================================================
+DOAJ DATA QUALITY REPORT
+======================================================================
+Generated: 2026-01-23 01:56:33.307750
+
+OVERALL STATISTICS
+----------------------------------------------------------------------
+Total journals in DOAJ: 22,492
+Diamond OA journals: 14,261 (63.4%)
+Non-Diamond OA journals: 8,231
+
+APC DISTRIBUTION
+----------------------------------------------------------------------
+  no: 14,261 (63.4%)
+  yes: 8,231 (36.6%)
+
+TOP 10 COUNTRIES (Diamond OA)
+----------------------------------------------------------------------
+  Brazil: 1,314
+  Indonesia: 1,245
+  Spain: 955
+  Poland: 749
+  United States: 661
+  Türkiye: 616
+  Iran, Islamic Republic of: 599
+  Russian Federation: 585
+  United Kingdom: 499
+  Italy: 477
+
+TOP 10 PUBLISHERS (Diamond OA)
+----------------------------------------------------------------------
+  Wolters Kluwer Medknow Publications: 164
+  Sciendo: 125
+  Emerald Publishing: 72
+  Istanbul University Press: 59
+  SpringerOpen: 58
+  Universidad Complutense de Madrid: 51
+  Elsevier: 49
+  Atatürk University: 48
+  University of Bologna: 46
+  Lodz University Press: 43
+
+MISSING DATA ANALYSIS
+----------------------------------------------------------------------
+  ISSN: 5,807 missing (40.7%)
+  EISSN: 572 missing (4.0%)
+  Publisher: 0 missing (0.0%)
+  Country: 0 missing (0.0%)
+
+LICENSE DISTRIBUTION (Diamond OA)
+----------------------------------------------------------------------
+  CC BY: 5,594
+  CC BY-NC: 2,669
+  CC BY-NC-ND: 2,619
+  CC BY-NC-SA: 1,610
+  CC BY-SA: 1,092
+  CC BY-ND: 204
+  Publisher's own license: 141
+  CC BY, CC BY-NC-ND: 129
+  CC BY, CC BY-NC: 81
+  CC BY, CC BY-ND, CC BY-NC-ND: 23
+
+======================================================================

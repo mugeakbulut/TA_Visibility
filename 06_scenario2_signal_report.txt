@@ -1,0 +1,49 @@
+======================================================================
+SCENARIO 2: SIGNAL-DRIVEN DISCOVERY - SIMULATION REPORT
+======================================================================
+Generated: 2026-01-23 14:35:02.904665
+
+METHODOLOGY
+----------------------------------------------------------------------
+Algorithm: Composite scoring with external signals
+  - Relevance weight: 50%
+  - Citations weight: 25%
+  - Publisher weight: 15% (TAES-based)
+  - Recency weight: 10%
+
+SIGNAL-DRIVEN STATISTICS
+----------------------------------------------------------------------
+Total rankings: 12,000
+Queries processed: 600
+
+PUBLISHER DISTRIBUTION (Top 10)
+----------------------------------------------------------------------
+  Oxford University Press                  2429 ( 20.2%)
+  Elsevier BV                              1967 ( 16.4%)
+  Cambridge University Press               1936 ( 16.1%)
+  Springer Nature                          1260 ( 10.5%)
+  Wiley                                     620 (  5.2%)
+  Unknown                                   529 (  4.4%)
+  Springer Science+Business Media           328 (  2.7%)
+  Nature Portfolio                          242 (  2.0%)
+  Taylor & Francis                          196 (  1.6%)
+  IOP Publishing                            185 (  1.5%)
+
+TA EXPOSURE DISTRIBUTION
+----------------------------------------------------------------------
+  high       7788 ( 64.9%)
+  none       2122 ( 17.7%)
+  low        1374 ( 11.5%)
+  medium      716 (  6.0%)
+
+SCENARIO COMPARISON
+----------------------------------------------------------------------
+Diamond OA Invisibility Rate: 44.4%
+
+KEY FINDINGS
+----------------------------------------------------------------------
+  • Top 3 publishers (signal): 52.8%
+  • High TA exposure (signal): 64.9%
+  • Discovery Trap Effect: 44.4% Diamond OA lost
+
+======================================================================

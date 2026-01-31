@@ -1,0 +1,68 @@
+======================================================================
+OPENALEX WORKS COLLECTION REPORT
+======================================================================
+Generated: 2026-01-23 02:58:36.663486
+
+COLLECTION STATISTICS
+----------------------------------------------------------------------
+Total queries processed: 600
+Total works retrieved: 60,000
+Average works per query: 100.0
+Total processing time: 14.4 minutes
+
+WORKS BY FIELD
+----------------------------------------------------------------------
+  Computer Science: 10,000 works
+  Economics, Econometrics and Finance: 10,000 works
+  Environmental Science: 10,000 works
+  Medicine: 10,000 works
+  Physics and Astronomy: 10,000 works
+  Social Sciences: 10,000 works
+
+OPEN ACCESS STATUS DISTRIBUTION
+----------------------------------------------------------------------
+  closed: 42,511 (70.9%)
+  bronze: 6,337 (10.6%)
+  green: 5,249 (8.7%)
+  gold: 2,295 (3.8%)
+  diamond: 1,912 (3.2%)
+  hybrid: 1,696 (2.8%)
+
+TOP 20 PUBLISHERS
+----------------------------------------------------------------------
+  Elsevier BV: 9,244 (15.4%)
+  Unknown: 7,287 (12.1%)
+  Wiley: 3,666 (6.1%)
+  Oxford University Press: 2,599 (4.3%)
+  Nature Portfolio: 2,309 (3.8%)
+  Springer Science+Business Media: 2,275 (3.8%)
+  American Physical Society: 1,798 (3.0%)
+  Institute of Electrical and Electronics Engineers: 1,351 (2.3%)
+  Massachusetts Medical Society: 1,335 (2.2%)
+  Cambridge University Press: 1,310 (2.2%)
+  Taylor & Francis: 1,308 (2.2%)
+  SAGE Publishing: 1,301 (2.2%)
+  Association of College and Research Libraries: 1,145 (1.9%)
+  American Association for the Advancement of Scienc...: 1,108 (1.8%)
+  Lippincott Williams & Wilkins: 1,101 (1.8%)
+  American Institute of Physics: 1,030 (1.7%)
+  IOP Publishing: 692 (1.2%)
+  American Chemical Society: 642 (1.1%)
+  Japan Society of Medical Entomology and Zoology: 568 (0.9%)
+  University of Chicago Press: 540 (0.9%)
+
+CITATION STATISTICS
+----------------------------------------------------------------------
+  Total citations: 122,850,571
+  Mean citations per work: 2047.5
+  Median citations: 1233
+  Max citations: 801,215
+
+MISSING DATA ANALYSIS
+----------------------------------------------------------------------
+  doi: 6,196 (10.3%)
+  publisher: 2,474 (4.1%)
+  venue_name: 0 (0.0%)
+  pub_year: 0 (0.0%)
+
+======================================================================

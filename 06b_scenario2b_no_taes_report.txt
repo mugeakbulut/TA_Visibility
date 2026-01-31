@@ -1,0 +1,32 @@
+======================================================================
+SCENARIO 2b: SIGNAL-DRIVEN WITHOUT TAES - REPORT
+======================================================================
+Generated: 2026-01-26 11:40:43.195785
+
+METHODOLOGY
+----------------------------------------------------------------------
+Algorithm: Composite scoring WITHOUT publisher prestige signal
+  - Relevance weight: 55%
+  - Citations weight: 30%
+  - Publisher weight: 0% ← NO TAES
+  - Recency weight: 15%
+
+STATISTICS
+----------------------------------------------------------------------
+Total rankings: 12,000
+Queries processed: 600
+
+TA EXPOSURE DISTRIBUTION
+----------------------------------------------------------------------
+  High         48.6%
+  Medium        3.8%
+  Low          19.5%
+  None         28.2%
+
+CRITICAL FINDING
+----------------------------------------------------------------------
+TAES Effect on High-TA Publishers: +16.3%
+  - Without TAES: 48.6%
+  - With TAES: 64.9%
+
+======================================================================

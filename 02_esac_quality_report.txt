@@ -1,0 +1,46 @@
+======================================================================
+ESAC REGISTRY QUALITY REPORT
+======================================================================
+Generated: 2026-01-23 01:59:01.750007
+
+OVERALL STATISTICS
+----------------------------------------------------------------------
+Total transformative agreements: 1,476
+Unique publishers: 67
+Total contracts: 0
+
+TOP 15 PUBLISHERS BY AGREEMENT COUNT
+----------------------------------------------------------------------
+  Cambridge University Press: 96 agreements, 62 countries
+  The Company Of Biologists: 86 agreements, 69 countries
+  Iop Publishing: 81 agreements, 53 countries
+  American Chemical Society: 68 agreements, 47 countries
+  Royal Society Of Chemistry: 68 agreements, 36 countries
+  Springer Nature: 68 agreements, 43 countries
+  Wiley: 67 agreements, 42 countries
+  Taylor & Francis: 64 agreements, 35 countries
+  Oxford University Press: 64 agreements, 41 countries
+  Elsevier: 59 agreements, 43 countries
+  Association For Computing Machinery: 55 agreements, 43 countries
+  The Royal Society: 55 agreements, 21 countries
+  Sage: 50 agreements, 29 countries
+  John Benjamins Publishing: 47 agreements, 26 countries
+  Walter De Gruyter: 41 agreements, 24 countries
+
+AGREEMENT DISTRIBUTION STATISTICS
+----------------------------------------------------------------------
+  Mean agreements per publisher: 22.0
+  Median agreements per publisher: 9
+  Max agreements (single publisher): 96
+
+MISSING DATA ANALYSIS
+----------------------------------------------------------------------
+  Publisher: 0 missing (0.0%)
+  Institution_Consortium: 0 missing (0.0%)
+  Country: 0 missing (0.0%)
+  Agreement_Info: 0 missing (0.0%)
+  Start_Year: 0 missing (0.0%)
+  End_Year: 0 missing (0.0%)
+  URL: 1,476 missing (100.0%)
+
+======================================================================
